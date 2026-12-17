@@ -1,0 +1,70 @@
+name: Verify showcase
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Laravel, Data Lab dan frontend
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check tracked files for private data
+        run: bash .github/check-release-inputs.sh
+
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.3'
+          extensions: mbstring, pdo_sqlite, pdo_mysql, gd, xmlwriter, zip, intl
+          tools: composer:v2
+          coverage: none
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Periksa dependensi PHP
+        run: |
+          composer validate --no-check-publish
+          composer install --prefer-dist --no-interaction --no-progress
+          composer audit --locked --no-interaction
+
+      - name: Periksa dependensi dan bangun aset
+        run: |
+          npm ci --ignore-scripts
+          npm audit --audit-level=high
+          npm run build
+
+      - name: Uji Laravel dengan database sementara
+        env:
+          APP_ENV: testing
+          APP_DEBUG: 'false'
+          DB_CONNECTION: sqlite
+          DB_DATABASE: ':memory:'
+          DB_URL: ''
+          SESSION_DRIVER: array
+          CACHE_STORE: array
+        run: |
+          export APP_KEY="base64:$(openssl rand -base64 32)"
+          php vendor/bin/phpunit
+
+      - name: Uji pengolahan data dengan data contoh
+        run: |
+          python -B -m database.showcase --check
+          python -B -m unittest discover -s tests/Unit -p 'test_*.py'

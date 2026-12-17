@@ -1,0 +1,29 @@
+{
+  "rows": 288,
+  "members": 24,
+  "groups": 240,
+  "unclassified": 0,
+  "empty": 0,
+  "partial": 0,
+  "multiple": 48,
+  "supportFloor": 2,
+  "categories": {
+    "300": 40,
+    "500": 60,
+    "600": 56,
+    "800": 96,
+    "900": 36
+  },
+  "pairs": [
+    {
+      "left": "500",
+      "right": "800",
+      "count": 36
+    },
+    {
+      "left": "300",
+      "right": "600",
+      "count": 12
+    }
+  ]
+}

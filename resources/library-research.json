@@ -1,0 +1,39 @@
+{
+  "months": {
+    "2026-01": {
+      "loans": 24,
+      "late": 6
+    },
+    "2026-02": {
+      "loans": 36,
+      "late": 9
+    },
+    "2026-03": {
+      "loans": 30,
+      "late": 7
+    }
+  },
+  "periods": {
+    "semua": {
+      "titles": 6,
+      "categories": {
+        "300 - Ilmu Sosial": 30,
+        "800 - Sastra": 27,
+        "500 - Ilmu Murni": 27,
+        "Tanpa klasifikasi": 6
+      },
+      "books": {
+        "Atlas Hujan": 15,
+        "Bahasa dan Ingatan": 15,
+        "Bumi Setelah Senja": 15,
+        "Jejak Kota Lama": 15,
+        "Logika Data": 15
+      }
+    }
+  },
+  "quality": {
+    "withoutTitle": 3,
+    "withoutClass": 6,
+    "withoutInventory": 3
+  }
+}

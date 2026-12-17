@@ -1,0 +1,150 @@
+{
+  "months": {
+    "2024-04": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-05": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-06": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-07": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-08": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-09": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-10": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-11": {
+      "loans": 8,
+      "late": 2
+    },
+    "2024-12": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-01": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-02": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-03": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-04": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-05": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-06": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-07": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-08": {
+      "loans": 8,
+      "late": 2
+    },
+    "2025-09": null,
+    "2025-10": null,
+    "2025-11": null,
+    "2025-12": null,
+    "2026-01": {
+      "loans": 8,
+      "late": 2
+    },
+    "2026-02": {
+      "loans": 8,
+      "late": 2
+    },
+    "2026-03": {
+      "loans": 8,
+      "late": 2
+    }
+  },
+  "periods": {
+    "semua": {
+      "titles": 6,
+      "books": {
+        "Atlas Hujan": 27,
+        "Ruang Tumbuh": 27,
+        "Bahasa dan Ingatan": 27,
+        "Logika Data": 27,
+        "Jejak Kota Lama": 26
+      },
+      "categories": {
+        "Sastra": 80,
+        "Bahasa": 60,
+        "Ilmu Murni": 20
+      }
+    },
+    "2024": {
+      "titles": 6,
+      "books": {
+        "Atlas Hujan": 12,
+        "Ruang Tumbuh": 12,
+        "Bahasa dan Ingatan": 12,
+        "Logika Data": 12,
+        "Jejak Kota Lama": 12
+      },
+      "categories": {
+        "Sastra": 36,
+        "Bahasa": 27,
+        "Ilmu Murni": 9
+      }
+    },
+    "2025": {
+      "titles": 6,
+      "books": {
+        "Atlas Hujan": 11,
+        "Ruang Tumbuh": 11,
+        "Bahasa dan Ingatan": 11,
+        "Logika Data": 11,
+        "Jejak Kota Lama": 10
+      },
+      "categories": {
+        "Sastra": 32,
+        "Bahasa": 24,
+        "Ilmu Murni": 8
+      }
+    },
+    "2026": {
+      "titles": 6,
+      "books": {
+        "Atlas Hujan": 4,
+        "Ruang Tumbuh": 4,
+        "Bahasa dan Ingatan": 4,
+        "Logika Data": 4,
+        "Jejak Kota Lama": 4
+      },
+      "categories": {
+        "Sastra": 12,
+        "Bahasa": 9,
+        "Ilmu Murni": 3
+      }
+    }
+  }
+}
